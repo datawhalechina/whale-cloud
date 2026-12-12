@@ -200,7 +200,7 @@ whalecloud/
 - 📚 **补理论**：原理相关的内容请提到 [whalecloud-theory](https://github.com/datawhalechina/whalecloud-theory)
 - 🛠️ **做应用**：落地样例请提到 [whalecloud-apply](https://github.com/datawhalechina/whalecloud-apply)
 
-&emsp;&emsp;想深度参与的同学可以在鲸云 talk 上与我们联系，或通过 Issue 联系我们，我们会把你加入维护者。
+&emsp;&emsp;想深度参与的同学可以在datawhale、鲸云talk 上与我们联系，或通过 Issue 联系我们，我们会把你加入维护者。
 
 ## 🙏 致谢
 
@@ -212,12 +212,6 @@ whalecloud/
 
 - 感谢 [@Sm1les](https://github.com/Sm1les) 对本项目的帮助与支持
 - 感谢所有为本项目做出贡献的开发者 ❤️
-
-<div align="center">
-  <a href="https://github.com/datawhalechina/whalecloud/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=datawhalechina/whalecloud" />
-  </a>
-</div>
 
 ## ⭐ Star History
 

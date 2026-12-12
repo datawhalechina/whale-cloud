@@ -134,7 +134,7 @@
 1. 选一个模型，按它的 README 复现基线，确认你的数字和表里对得上；
 2. 只改你要验证的那一处，其余配置保持不变；
 3. 用模型目录下的 `eval/` 脚本跑完整评测；
-4. 提交 PR，把结果追加到该模型 README 的「社区变体」表里。
+4. 提交 PR，把结果追加到该模型 README 的模型变体表里。
 
 | 模型 | 变体 | 改了什么 | 关键结果 | 作者 |
 | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ whalecloud/
 我们欢迎任何形式的贡献！
 
 - 🐛 **报告 Bug**：发现问题请提交 Issue
-- 🧪 **提交算法变体**：按「[在鲸云上做实验](#-在鲸云上做实验)」的流程提 PR
+- 🧪 **提交算法变体**：按[在鲸云上做实验](#-在鲸云上做实验)的流程提 PR
 - 🐋 **认领模型**：路线图里 📅 的模型都可以认领，在 Issue 里说一声
 - 📚 **补理论**：原理相关的内容请提到 [whalecloud-theory](https://github.com/datawhalechina/whalecloud-theory)
 - 🛠️ **做应用**：落地样例请提到 [whalecloud-apply](https://github.com/datawhalechina/whalecloud-apply)

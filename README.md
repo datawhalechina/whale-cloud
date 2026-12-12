@@ -93,22 +93,16 @@
       <td align="center">📅</td>
     </tr>
     <tr>
-      <td rowspan="3" align="center"><b>🎨 生成模型</b></td>
-      <td rowspan="3" align="center">第二篇</td>
-      <td>whalecloud-vae</td>
-      <td>图像 / 视频编码器：把像素压进潜空间</td>
-      <td align="center">待定</td>
-      <td align="center">📅</td>
-    </tr>
-    <tr>
+      <td rowspan="2" align="center"><b>🎨 生成模型</b></td>
+      <td rowspan="2" align="center">第二篇</td>
       <td>whalecloud-image</td>
-      <td>文生图与图像编辑：DiT + 流匹配</td>
+      <td>图像生成：DiT + 流匹配</td>
       <td align="center">待定</td>
       <td align="center">📅</td>
     </tr>
     <tr>
       <td>whalecloud-video</td>
-      <td>图生视频：时空注意力、条件控制、步数蒸馏</td>
+      <td>视频生成：时空注意力、条件控制、步数蒸馏</td>
       <td align="center">待定</td>
       <td align="center">📅</td>
     </tr>

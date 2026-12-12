@@ -232,10 +232,10 @@ whalecloud/
 
 ```bibtex
 @misc{whalecloud2026,
-  title        = {WhaleCloud: Datawhale's Lightweight Model Series},
+  title        = {WhaleCloud: Datawhale Lightweight Model Series},
   author       = {Datawhale},
   year         = {2026},
-  howpublished = {\url{https://github.com/datawhalechina/whalecloud}}
+  howpublished = {https://github.com/datawhalechina/whalecloud}
 }
 ```
 

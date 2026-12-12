@@ -54,7 +54,7 @@
 | 组成 | 做什么 | 适合谁先来 |
 | --- | --- | --- |
 | [whalecloud-theory](https://github.com/datawhalechina/whalecloud-theory) | 出理论：四篇教程，讲清每个模型背后的原理与演化 | 想系统学原理、有想法想先写出来的同学 |
-| **whalecloud**（本仓库） | 出模型：四个板块的系列模型，代码、权重、基线、评测 | 有一定基础、想动手改模型的同学 |
+| **whalecloud**（主仓库） | 出模型：四个板块的系列模型，代码、权重、基线、评测 | 有一定基础、想动手改模型的同学 |
 | [whalecloud-apply](https://github.com/datawhalechina/whalecloud-apply) | 出样例：鲸云模型在各个领域的落地 | 想做应用、做 demo 的同学 |
 | [鲸云 talk](#-鲸云-talk) | 定期线上分享、论文讲解、招募 | 所有人，尤其是零基础的同学 |
 

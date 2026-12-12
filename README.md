@@ -183,12 +183,12 @@ whalecloud/
 ## 🗺️ 路线图
 
 - [ ] **语言模型**：whalecloud-llm 发布基础版（预训练 + SFT）
+- [ ] LLM 完善后，招募 infra、前端交互设计、数据评测方向的同学，一起完成评测、部署和发布
 - [ ] **视觉语言模型**：whalecloud-vl，在 whalecloud-llm 上接视觉编码器
 - [ ] **图像生成模型**：whalecloud-image
 - [ ] **视频生成模型**：whalecloud-video
 - [ ] **统一理解生成**：whalecloud-unify
 - [ ] **交互式视频世界模型**：whalecloud-world
-- [ ] LLM 完善后，招募 infra、前端交互设计、数据评测方向的同学，一起完成评测、部署和发布
 
 ## 🤝 如何贡献
 

@@ -48,7 +48,7 @@
 ## 🔄 三个仓库 + 一个会场
 
 <div align="center">
-  <img src="./images/ecosystem.png" alt="三个仓库与一个会场" width="100%">
+  <img src="./assets/ecosystem.png" alt="三个仓库与一个会场" width="100%">
 </div>
 
 | 组成 | 做什么 | 适合谁先来 |

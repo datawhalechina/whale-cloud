@@ -183,13 +183,13 @@ whalecloud/
 - 📚 **补理论**：原理相关的内容请提到 [whalecloud-theory](https://github.com/datawhalechina/whalecloud-theory)
 - 🛠️ **做应用**：落地样例请提到 [whalecloud-apply](https://github.com/datawhalechina/whalecloud-apply)
 
-&emsp;&emsp;想深度参与的同学可以在鲸云 talk 上报名，或通过 Issue 联系我们，我们会把你加入维护者。
+&emsp;&emsp;想深度参与的同学可以在鲸云 talk 上与我们联系，或通过 Issue 联系我们，我们会把你加入维护者。
 
 ## 🙏 致谢
 
 ### 核心贡献者
 
-- [待填写](https://github.com/)（项目负责人）
+- [李昀迪](https://github.com/)（项目负责人，datawhale成员）
 
 ### 特别感谢
 
@@ -209,13 +209,6 @@ whalecloud/
     <img src="https://api.star-history.com/svg?repos=datawhalechina/whalecloud&type=Date" alt="Star History" width="90%">
   </a>
   <p>⭐ 如果这个项目对你有帮助，请给我们一个 Star！</p>
-</div>
-
-## 关于 Datawhale
-
-<div align="center">
-  <img src="./images/datawhale.png" alt="Datawhale" width="30%">
-  <p>扫描二维码关注 Datawhale 公众号，获取更多优质开源内容</p>
 </div>
 
 ## 🎓 引用

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./images/head.png" alt="whalecloud" width="100%">
+  <img src="./assets/head.png" alt="whalecloud" width="100%">
   <h1>WhaleCloud 鲸云</h1>
 </div>
 

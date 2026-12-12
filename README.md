@@ -66,20 +66,6 @@
 
 ## 🐋 模型家族
 
-> 状态说明：✅ 已发布（可点击进入模型主页） · 🚧 开发中 · 📅 规划中
-
-```mermaid
-flowchart LR
-    LLM["whalecloud-llm"] --> VL["whalecloud-vl"]
-    VL --> VID["whalecloud-video"]
-    VAE["whalecloud-vae"] --> IMG["whalecloud-image-gen"]
-    IMG --> VGEN["whalecloud-video-gen"]
-    VL --> UNI["whalecloud-unify"]
-    IMG --> UNI
-    VGEN --> WORLD["whalecloud-world"]
-    UNI --> WORLD
-```
-
 ### 一、理解模型
 
 | 模型 | 简介 | 参数量 | 对应理论 | 状态 |
@@ -108,7 +94,7 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | whalecloud-world | 接收按键动作、边画边播的块因果视频生成器 | 待定 | 第四篇 | 📅 |
 
-> 模型发布后，把模型名改成指向 `./<模型名>/README.md` 的链接，状态改为 ✅。
+> 状态说明：✅ 已发布（可点击进入模型主页） · 🚧 开发中 · 📅 规划中
 
 ## 🧪 在鲸云上做实验
 

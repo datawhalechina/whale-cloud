@@ -66,33 +66,70 @@
 
 ## 🐋 模型家族
 
-### 一、理解模型
-
-| 模型 | 简介 | 参数量 | 对应理论 | 状态 |
-| --- | --- | --- | --- | --- |
-| [whalecloud-llm](./whalecloud-llm/README.md) | 语言底座：分词、预训练、SFT、偏好对齐，整个系列共用的语言主干 | 待定 | 第一篇第 2 章 | 🚧 |
-| whalecloud-vl | 图像理解：视觉编码器 + 连接器，接到 whalecloud-llm 上 | 待定 | 第一篇第 3、4、5 章 | 📅 |
-| whalecloud-video | 视频理解：时间维位置编码、长视频与流式输入 | 待定 | 第一篇第 4、6、7 章 | 📅 |
-
-### 二、生成模型
-
-| 模型 | 简介 | 参数量 | 对应理论 | 状态 |
-| --- | --- | --- | --- | --- |
-| whalecloud-vae | 图像 / 视频编码器：把像素压进潜空间 | 待定 | 第二篇第 3 章 | 📅 |
-| whalecloud-image-gen | 文生图与图像编辑：DiT + 流匹配 | 待定 | 第二篇第 2、4、5 章 | 📅 |
-| whalecloud-video-gen | 图生视频：时空注意力、条件控制、步数蒸馏 | 待定 | 第二篇第 4–7 章 | 📅 |
-
-### 三、统一理解生成模型
-
-| 模型 | 简介 | 参数量 | 对应理论 | 状态 |
-| --- | --- | --- | --- | --- |
-| whalecloud-unify | 一个模型既能看图、又能画图 | 待定 | 第三篇 | 📅 |
-
-### 四、交互式视频世界模型
-
-| 模型 | 简介 | 参数量 | 对应理论 | 状态 |
-| --- | --- | --- | --- | --- |
-| whalecloud-world | 接收按键动作、边画边播的块因果视频生成器 | 待定 | 第四篇 | 📅 |
+<table>
+  <thead>
+    <tr>
+      <th>板块</th>
+      <th>对应理论</th>
+      <th>模型</th>
+      <th>简介</th>
+      <th>参数量</th>
+      <th>状态</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2" align="center"><b>🧠 理解模型</b></td>
+      <td rowspan="2" align="center">第一篇</td>
+      <td><a href="./whalecloud-llm/README.md">whalecloud-llm</a></td>
+      <td>语言底座：分词、预训练、SFT、偏好对齐，整个系列共用的语言主干</td>
+      <td align="center">待定</td>
+      <td align="center">🚧</td>
+    </tr>
+    <tr>
+      <td>whalecloud-vl</td>
+      <td>图像理解：视觉编码器 + 连接器，接到 whalecloud-llm 上</td>
+      <td align="center">待定</td>
+      <td align="center">📅</td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>🎨 生成模型</b></td>
+      <td rowspan="3" align="center">第二篇</td>
+      <td>whalecloud-vae</td>
+      <td>图像 / 视频编码器：把像素压进潜空间</td>
+      <td align="center">待定</td>
+      <td align="center">📅</td>
+    </tr>
+    <tr>
+      <td>whalecloud-image</td>
+      <td>文生图与图像编辑：DiT + 流匹配</td>
+      <td align="center">待定</td>
+      <td align="center">📅</td>
+    </tr>
+    <tr>
+      <td>whalecloud-video</td>
+      <td>图生视频：时空注意力、条件控制、步数蒸馏</td>
+      <td align="center">待定</td>
+      <td align="center">📅</td>
+    </tr>
+    <tr>
+      <td align="center"><b>🔄 统一理解生成模型</b></td>
+      <td align="center">第三篇</td>
+      <td>whalecloud-unify</td>
+      <td>一个模型既能看图、又能画图</td>
+      <td align="center">待定</td>
+      <td align="center">📅</td>
+    </tr>
+    <tr>
+      <td align="center"><b>🎮 交互式世界模型</b></td>
+      <td align="center">第四篇</td>
+      <td>whalecloud-world</td>
+      <td>接收按键动作、边画边播的块因果视频生成器</td>
+      <td align="center">待定</td>
+      <td align="center">📅</td>
+    </tr>
+  </tbody>
+</table>
 
 > 状态说明：✅ 已发布（可点击进入模型主页） · 🚧 开发中 · 📅 规划中
 

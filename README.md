@@ -45,10 +45,10 @@
 - 🔧 **能改**：统一的目录结构和评测协议，换一个注意力、换一个损失，跑完就有可对比的数字
 - 🚀 **能用**：提供权重、推理脚本和服务接口，落地样例见 [whalecloud-apply](https://github.com/datawhalechina/whalecloud-apply)
 
-## 🔄 三个仓库 + 一个会场
+## 🔄 三个部分 + 一个会场
 
 <div align="center">
-  <img src="./assets/ecosystem.png" alt="三个仓库与一个会场" width="100%">
+  <img src="./assets/ecosystem.png" alt="三个部分与一个会场" width="100%">
 </div>
 
 | 组成 | 做什么 | 适合谁先来 |

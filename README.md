@@ -213,15 +213,6 @@ whalecloud/
 - 感谢 [@Sm1les](https://github.com/Sm1les) 对本项目的帮助与支持
 - 感谢所有为本项目做出贡献的开发者 ❤️
 
-## ⭐ Star History
-
-<div align="center">
-  <a href="https://star-history.com/#datawhalechina/whalecloud&Date">
-    <img src="https://api.star-history.com/svg?repos=datawhalechina/whalecloud&type=Date" alt="Star History" width="90%">
-  </a>
-  <p>⭐ 如果这个项目对你有帮助，请给我们一个 Star！</p>
-</div>
-
 ## 🎓 引用
 
 ```bibtex
